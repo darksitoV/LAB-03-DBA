@@ -1,0 +1,343 @@
+2026-11-19 05:31:18.756 UTC [1] LOG:  starting PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-19 05:31:18.757 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-11-19 05:31:18.757 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-11-19 05:31:18.761 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-11-19 05:31:18.768 UTC [25] LOG:  database system was interrupted; last known up at 2026-11-19 05:27:27 UTC
+2026-11-19 05:31:18.986 UTC [25] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-19 05:31:18.990 UTC [25] LOG:  redo starts at 0/191F168
+2026-11-19 05:31:18.995 UTC [25] LOG:  invalid record length at 0/19894A0: expected at least 24, got 0
+2026-11-19 05:31:18.995 UTC [25] LOG:  redo done at 0/1989428 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-19 05:31:19.019 UTC [23] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-19 05:31:19.057 UTC [23] LOG:  checkpoint complete: wrote 98 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.017 s, sync=0.013 s, total=0.041 s; sync files=56, longest=0.002 s, average=0.001 s; distance=424 kB, estimate=424 kB; lsn=0/19894A0, redo lsn=0/19894A0
+2026-11-19 05:31:19.064 UTC [1] LOG:  database system is ready to accept connections
+2026-11-19 05:31:23.430 UTC [1] LOG:  received SIGHUP, reloading configuration files
+2026-11-19 05:31:23.431 UTC [1] LOG:  parameter "log_connections" changed to "on"
+2026-11-19 05:31:23.431 UTC [1] LOG:  parameter "log_disconnections" changed to "on"
+2026-11-19 05:31:23.431 UTC [1] user= db= app= client= LOG:  parameter "log_line_prefix" changed to "%m [%p] user=%u db=%d app=%a client=%h "
+2026-11-19 05:31:23.431 UTC [1] user= db= app= client= LOG:  parameter "log_statement" changed to "ddl"
+2026-11-19 05:31:26.014 UTC [42] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:26.015 UTC [42] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:26.021 UTC [42] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.006 user=postgres database=comercial host=[local]
+2026-11-19 05:31:26.550 UTC [44] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=50044
+2026-11-19 05:31:26.559 UTC [44] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "app_ventas"
+2026-11-19 05:31:26.559 UTC [44] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "/var/lib/postgresql/data/pg_hba.conf" line 119: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-19 05:31:27.116 UTC [46] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=50054
+2026-11-19 05:31:27.124 UTC [46] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "usuario_inexistente"
+2026-11-19 05:31:27.124 UTC [46] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Role "usuario_inexistente" does not exist.
+	Connection matched file "/var/lib/postgresql/data/pg_hba.conf" line 119: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-19 05:31:27.700 UTC [48] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=50064
+2026-11-19 05:31:27.708 UTC [48] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:31:27.708 UTC [48] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-19 05:31:27.712 UTC [48] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.012 user=app_ventas database=comercial host=127.0.0.1 port=50064
+2026-11-19 05:31:29.230 UTC [50] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:29.231 UTC [50] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:29.236 UTC [50] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.006 user=postgres database=comercial host=[local]
+2026-11-19 05:31:29.827 UTC [52] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:29.829 UTC [52] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:29.830 UTC [52] user=postgres db=comercial app=psql client=[local] LOG:  statement: REVOKE UPDATE ON clientes FROM soporte_ana;
+2026-11-19 05:31:29.832 UTC [52] user=postgres db=comercial app=psql client=[local] LOG:  statement: GRANT UPDATE ON clientes TO app_ventas;
+2026-11-19 05:31:29.833 UTC [52] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER TABLE clientes ADD COLUMN segmento VARCHAR(20);
+2026-11-19 05:31:29.835 UTC [52] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE ROLE rol_temporal LOGIN PASSWORD '<REDACTED>';
+2026-11-19 05:31:29.840 UTC [52] user=postgres db=comercial app=psql client=[local] LOG:  statement: DROP ROLE rol_temporal;
+2026-11-19 05:31:29.841 UTC [52] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=comercial host=[local]
+2026-11-19 05:31:31.425 UTC [54] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:31.426 UTC [54] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:31.430 UTC [54] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.004 user=postgres database=comercial host=[local]
+2026-11-19 05:31:31.928 UTC [56] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=51166
+2026-11-19 05:31:31.937 UTC [56] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:31:31.937 UTC [56] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-19 05:31:31.941 UTC [56] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.013 user=app_ventas database=comercial host=127.0.0.1 port=51166
+2026-11-19 05:31:32.438 UTC [58] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:32.439 UTC [58] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:32.443 UTC [58] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:31:33.017 UTC [60] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:33.018 UTC [60] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:33.020 UTC [60] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER SYSTEM SET log_statement = 'mod';
+2026-11-19 05:31:33.045 UTC [1] user= db= app= client= LOG:  received SIGHUP, reloading configuration files
+2026-11-19 05:31:33.046 UTC [60] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.028 user=postgres database=comercial host=[local]
+2026-11-19 05:31:33.046 UTC [1] user= db= app= client= LOG:  parameter "log_statement" changed to "mod"
+2026-11-19 05:31:35.588 UTC [62] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=51174
+2026-11-19 05:31:35.596 UTC [62] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:31:35.596 UTC [62] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-19 05:31:35.598 UTC [62] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: UPDATE clientes SET telefono = '6679990000' WHERE id = 3
+2026-11-19 05:31:35.601 UTC [62] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.012 user=app_ventas database=comercial host=127.0.0.1 port=51174
+2026-11-19 05:31:37.167 UTC [64] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:37.168 UTC [64] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:37.172 UTC [64] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:31:37.746 UTC [66] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=51190
+2026-11-19 05:31:37.753 UTC [66] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:31:37.753 UTC [66] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=psql
+2026-11-19 05:31:37.755 UTC [66] user=soporte_ana db=comercial app=psql client=127.0.0.1 LOG:  statement: DELETE FROM clientes WHERE id = 5
+2026-11-19 05:31:37.756 UTC [66] user=soporte_ana db=comercial app=psql client=127.0.0.1 ERROR:  permission denied for table clientes
+2026-11-19 05:31:37.756 UTC [66] user=soporte_ana db=comercial app=psql client=127.0.0.1 STATEMENT:  DELETE FROM clientes WHERE id = 5
+2026-11-19 05:31:37.757 UTC [66] user=soporte_ana db=comercial app=psql client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.010 user=soporte_ana database=comercial host=127.0.0.1 port=51190
+2026-11-19 05:31:38.319 UTC [68] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:38.319 UTC [68] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:38.321 UTC [68] user=postgres db=comercial app=psql client=[local] LOG:  statement: DROP ROLE soporte_ana;
+2026-11-19 05:31:38.321 UTC [68] user=postgres db=comercial app=psql client=[local] ERROR:  role "soporte_ana" cannot be dropped because some objects depend on it
+2026-11-19 05:31:38.321 UTC [68] user=postgres db=comercial app=psql client=[local] DETAIL:  privileges for table clientes
+2026-11-19 05:31:38.321 UTC [68] user=postgres db=comercial app=psql client=[local] STATEMENT:  DROP ROLE soporte_ana;
+2026-11-19 05:31:38.321 UTC [68] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.003 user=postgres database=comercial host=[local]
+2026-11-19 05:31:39.854 UTC [70] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:39.855 UTC [70] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:39.859 UTC [70] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:31:40.418 UTC [72] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=46442
+2026-11-19 05:31:40.426 UTC [72] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:31:40.426 UTC [72] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=reporte-mensual
+2026-11-19 05:31:43.889 UTC [74] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:43.890 UTC [74] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:43.896 UTC [74] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.007 user=postgres database=comercial host=[local]
+2026-11-19 05:31:44.465 UTC [76] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:44.466 UTC [76] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:44.470 UTC [76] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:31:44.988 UTC [78] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:31:44.989 UTC [78] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:31:44.992 UTC [78] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.004 user=postgres database=comercial host=[local]
+2026-11-19 05:32:42.114 UTC [81] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:32:42.115 UTC [81] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:32:42.128 UTC [81] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.014 user=postgres database=comercial host=[local]
+2026-11-19 05:32:44.685 UTC [83] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:32:44.686 UTC [83] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:32:44.691 UTC [83] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:32:47.302 UTC [85] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:32:47.304 UTC [85] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:32:47.308 UTC [85] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:32:49.865 UTC [87] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:32:49.866 UTC [87] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:32:49.871 UTC [87] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:32:52.426 UTC [89] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:32:52.428 UTC [89] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:32:52.432 UTC [89] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.006 user=postgres database=comercial host=[local]
+2026-11-19 05:32:54.988 UTC [91] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:32:54.989 UTC [91] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:32:54.994 UTC [91] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.006 user=postgres database=comercial host=[local]
+2026-11-19 05:32:57.524 UTC [93] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:32:57.525 UTC [93] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:32:57.528 UTC [93] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:33:00.079 UTC [95] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:00.080 UTC [95] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:00.084 UTC [95] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:33:02.616 UTC [97] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:02.617 UTC [97] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:02.621 UTC [97] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:33:05.151 UTC [99] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:05.153 UTC [99] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:05.157 UTC [99] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:33:07.708 UTC [101] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:07.710 UTC [101] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:07.714 UTC [101] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.006 user=postgres database=comercial host=[local]
+2026-11-19 05:33:10.301 UTC [103] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:10.302 UTC [103] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:10.306 UTC [103] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:33:10.461 UTC [72] user=soporte_ana db=comercial app=reporte-mensual client=127.0.0.1 LOG:  disconnection: session time: 0:01:30.042 user=soporte_ana database=comercial host=127.0.0.1 port=46442
+2026-11-19 05:33:12.820 UTC [105] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:12.822 UTC [105] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:12.826 UTC [105] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:33:14.371 UTC [107] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:14.373 UTC [107] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:14.379 UTC [107] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.008 user=postgres database=comercial host=[local]
+2026-11-19 05:33:14.923 UTC [109] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:14.925 UTC [109] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:14.930 UTC [109] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.007 user=postgres database=comercial host=[local]
+2026-11-19 05:33:15.490 UTC [111] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:15.491 UTC [111] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:15.495 UTC [111] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.004 user=postgres database=comercial host=[local]
+2026-11-19 05:33:16.074 UTC [113] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:16.075 UTC [113] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:16.078 UTC [113] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE SCHEMA auditoria;
+2026-11-19 05:33:16.100 UTC [113] user=postgres db=comercial app=psql client=[local] LOG:  statement: REVOKE ALL ON SCHEMA auditoria FROM PUBLIC;
+2026-11-19 05:33:16.102 UTC [113] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE TABLE auditoria.cambios_clientes (
+	    id_evento        BIGSERIAL PRIMARY KEY,
+	    momento          TIMESTAMPTZ NOT NULL DEFAULT now(),
+	    usuario_sesion   TEXT        NOT NULL DEFAULT session_user,
+	    usuario_efectivo TEXT        NOT NULL DEFAULT current_user,
+	    aplicacion       TEXT        DEFAULT current_setting('application_name'),
+	    ip_cliente       INET        DEFAULT inet_client_addr(),
+	    operacion        TEXT        NOT NULL,
+	    id_cliente       BIGINT,
+	    valores_antes    JSONB,
+	    valores_despues  JSONB
+	);
+2026-11-19 05:33:16.138 UTC [113] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.064 user=postgres database=comercial host=[local]
+2026-11-19 05:33:16.680 UTC [115] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:16.681 UTC [115] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:16.734 UTC [115] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.054 user=postgres database=comercial host=[local]
+2026-11-19 05:33:17.282 UTC [117] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:17.283 UTC [117] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:17.285 UTC [117] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE OR REPLACE FUNCTION auditoria.registrar_cambio_cliente()
+	RETURNS trigger
+	LANGUAGE plpgsql
+	SECURITY DEFINER
+	SET search_path = pg_catalog, public
+	AS $$
+	BEGIN
+	    IF TG_OP = 'INSERT' THEN
+	        INSERT INTO auditoria.cambios_clientes (operacion, id_cliente, valores_despues)
+	        VALUES (TG_OP, NEW.id, to_jsonb(NEW));
+	        RETURN NEW;
+	    ELSIF TG_OP = 'UPDATE' THEN
+	        INSERT INTO auditoria.cambios_clientes (operacion, id_cliente, valores_antes, valores_despues)
+	        VALUES (TG_OP, NEW.id, to_jsonb(OLD), to_jsonb(NEW));
+	        RETURN NEW;
+	    ELSIF TG_OP = 'DELETE' THEN
+	        INSERT INTO auditoria.cambios_clientes (operacion, id_cliente, valores_antes)
+	        VALUES (TG_OP, OLD.id, to_jsonb(OLD));
+	        RETURN OLD;
+	    END IF;
+	    RETURN NULL;
+	END;
+	$$;
+2026-11-19 05:33:17.293 UTC [117] user=postgres db=comercial app=psql client=[local] LOG:  statement: REVOKE ALL ON FUNCTION auditoria.registrar_cambio_cliente() FROM PUBLIC;
+2026-11-19 05:33:17.294 UTC [117] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE TRIGGER trg_auditoria_clientes
+	AFTER INSERT OR UPDATE OR DELETE ON clientes
+	FOR EACH ROW EXECUTE FUNCTION auditoria.registrar_cambio_cliente();
+2026-11-19 05:33:17.297 UTC [117] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.015 user=postgres database=comercial host=[local]
+2026-11-19 05:33:18.906 UTC [119] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:18.907 UTC [119] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:18.912 UTC [119] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.006 user=postgres database=comercial host=[local]
+2026-11-19 05:33:19.439 UTC [121] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=58886
+2026-11-19 05:33:19.448 UTC [121] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:33:19.448 UTC [121] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-19 05:33:19.450 UTC [121] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: UPDATE clientes SET rfc = 'GAMA780912ZZZ' WHERE id = 3
+2026-11-19 05:33:19.465 UTC [121] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.026 user=app_ventas database=comercial host=127.0.0.1 port=58886
+2026-11-19 05:33:19.981 UTC [123] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=58892
+2026-11-19 05:33:19.989 UTC [123] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:33:19.990 UTC [123] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=psql
+2026-11-19 05:33:19.994 UTC [123] user=app_ventas db=comercial app=psql client=127.0.0.1 ERROR:  permission denied for schema auditoria at character 15
+2026-11-19 05:33:19.994 UTC [123] user=app_ventas db=comercial app=psql client=127.0.0.1 STATEMENT:  SELECT * FROM auditoria.cambios_clientes
+2026-11-19 05:33:19.994 UTC [123] user=app_ventas db=comercial app=psql client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.013 user=app_ventas database=comercial host=127.0.0.1 port=58892
+2026-11-19 05:33:20.510 UTC [125] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:20.511 UTC [125] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:20.514 UTC [125] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.004 user=postgres database=comercial host=[local]
+2026-11-19 05:33:21.054 UTC [127] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:21.055 UTC [127] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:21.061 UTC [127] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.007 user=postgres database=comercial host=[local]
+2026-11-19 05:33:21.710 UTC [129] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:21.712 UTC [129] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:21.714 UTC [129] user=postgres db=comercial app=psql client=[local] LOG:  statement: INSERT INTO clientes (nombre, correo, rfc, edad, ciudad, codigo_postal)
+	VALUES ('Pedro Ruiz', 'pedro.ruiz@example.test', 'RUPE950101AAA', 30, 'Guasave', '81000');
+2026-11-19 05:33:21.718 UTC [129] user=postgres db=comercial app=psql client=[local] LOG:  statement: DELETE FROM clientes WHERE nombre = 'Pedro Ruiz';
+2026-11-19 05:33:21.721 UTC [129] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.011 user=postgres database=comercial host=[local]
+2026-11-19 05:33:22.341 UTC [131] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=58904
+2026-11-19 05:33:22.350 UTC [131] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:33:22.350 UTC [131] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-19 05:33:22.352 UTC [131] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: DELETE FROM auditoria.cambios_clientes
+2026-11-19 05:33:22.352 UTC [131] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 ERROR:  permission denied for schema auditoria at character 13
+2026-11-19 05:33:22.352 UTC [131] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 STATEMENT:  DELETE FROM auditoria.cambios_clientes
+2026-11-19 05:33:22.352 UTC [131] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: ALTER TABLE clientes DISABLE TRIGGER trg_auditoria_clientes
+2026-11-19 05:33:22.352 UTC [131] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 ERROR:  must be owner of table clientes
+2026-11-19 05:33:22.352 UTC [131] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 STATEMENT:  ALTER TABLE clientes DISABLE TRIGGER trg_auditoria_clientes
+2026-11-19 05:33:22.353 UTC [131] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.011 user=app_ventas database=comercial host=127.0.0.1 port=58904
+2026-11-19 05:33:22.900 UTC [133] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:22.901 UTC [133] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:22.903 UTC [133] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER TABLE clientes DISABLE TRIGGER trg_auditoria_clientes;
+2026-11-19 05:33:22.904 UTC [133] user=postgres db=comercial app=psql client=[local] LOG:  statement: UPDATE clientes SET rfc = 'GAMA780912GHI' WHERE id = 3;
+2026-11-19 05:33:22.906 UTC [133] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER TABLE clientes ENABLE TRIGGER trg_auditoria_clientes;
+2026-11-19 05:33:22.908 UTC [133] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.008 user=postgres database=comercial host=[local]
+2026-11-19 05:33:24.508 UTC [135] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:24.510 UTC [135] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:24.519 UTC [135] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.011 user=postgres database=comercial host=[local]
+2026-11-19 05:33:25.030 UTC [137] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=58908
+2026-11-19 05:33:25.038 UTC [137] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-19 05:33:25.038 UTC [137] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=psql
+2026-11-19 05:33:25.041 UTC [137] user=soporte_ana db=comercial app=psql client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.010 user=soporte_ana database=comercial host=127.0.0.1 port=58908
+2026-11-19 05:33:25.561 UTC [139] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:25.562 UTC [139] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:25.564 UTC [139] user=postgres db=comercial app=psql client=[local] LOG:  statement: UPDATE clientes SET segmento = 'regular';
+2026-11-19 05:33:25.570 UTC [139] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.009 user=postgres database=comercial host=[local]
+2026-11-19 05:33:26.132 UTC [141] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:26.133 UTC [141] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:26.137 UTC [141] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-11-19 05:33:26.653 UTC [143] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:26.654 UTC [143] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:26.660 UTC [143] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.007 user=postgres database=comercial host=[local]
+2026-11-19 05:33:27.181 UTC [145] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-19 05:33:27.182 UTC [145] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-19 05:33:27.185 UTC [145] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.004 user=postgres database=comercial host=[local]
+2026-11-19 05:36:19.095 UTC [23] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-19 05:36:27.674 UTC [23] user= db= app= client= LOG:  checkpoint complete: wrote 86 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=8.541 s, sync=0.020 s, total=8.580 s; sync files=64, longest=0.009 s, average=0.001 s; distance=262 kB, estimate=408 kB; lsn=0/19CAEB8, redo lsn=0/19CAE80
+2026-12-16 07:45:34.551 UTC [1] user= db= app= client= LOG:  starting PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-16 07:45:34.552 UTC [1] user= db= app= client= LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-16 07:45:34.553 UTC [1] user= db= app= client= LOG:  listening on IPv6 address "::", port 5432
+2026-12-16 07:45:34.557 UTC [1] user= db= app= client= LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-16 07:45:34.567 UTC [25] user= db= app= client= LOG:  database system was interrupted; last known up at 2026-11-19 05:36:27 UTC
+2026-12-16 07:45:34.831 UTC [27] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:34.831 UTC [27] user=postgres db=comercial app=[unknown] client=[local] FATAL:  the database system is starting up
+2026-12-16 07:45:34.946 UTC [25] user= db= app= client= LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-16 07:45:34.953 UTC [25] user= db= app= client= LOG:  redo starts at 0/19CAE80
+2026-12-16 07:45:34.953 UTC [25] user= db= app= client= LOG:  invalid record length at 0/19CAF68: expected at least 24, got 0
+2026-12-16 07:45:34.953 UTC [25] user= db= app= client= LOG:  redo done at 0/19CAF30 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-16 07:45:34.964 UTC [23] user= db= app= client= LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-16 07:45:34.995 UTC [23] user= db= app= client= LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.002 s, total=0.033 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/19CAF68, redo lsn=0/19CAF68
+2026-12-16 07:45:35.009 UTC [1] user= db= app= client= LOG:  database system is ready to accept connections
+2026-12-16 07:45:36.481 UTC [32] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:36.483 UTC [32] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=pg_isready
+2026-12-16 07:45:36.497 UTC [32] user=postgres db=comercial app=pg_isready client=[local] LOG:  disconnection: session time: 0:00:00.016 user=postgres database=comercial host=[local]
+2026-12-16 07:45:38.094 UTC [34] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:38.096 UTC [34] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:38.137 UTC [34] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.043 user=postgres database=comercial host=[local]
+2026-12-16 07:45:38.760 UTC [36] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:38.761 UTC [36] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:38.763 UTC [36] user=postgres db=comercial app=psql client=[local] LOG:  statement: INSERT INTO clientes (nombre, correo, telefono, rfc, edad, ciudad, codigo_postal) VALUES
+	('Ana Lopez', 'ANA.LOPEZ@example.test', '6671234567', 'LOAA850315AB', 41, 'Culiacan', '80000'),
+	('Jorge Díaz', 'sin-correo', '667', NULL, -3, 'Culiacán', '8000');
+2026-12-16 07:45:38.783 UTC [36] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.023 user=postgres database=comercial host=[local]
+2026-12-16 07:45:39.363 UTC [38] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:39.365 UTC [38] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:39.367 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON TABLE clientes IS 'Clientes de Comercializadora Norte. Propietario: Gerencia Comercial. Custodio: DBA. Clasificación: confidencial (contiene datos personales).';
+2026-12-16 07:45:39.371 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.id IS 'Identificador interno del cliente. Generado por el sistema.';
+2026-12-16 07:45:39.373 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.nombre IS 'Nombre completo. Dato personal identificador directo.';
+2026-12-16 07:45:39.374 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.correo IS 'Correo de contacto. Dato personal. Uso: notificaciones al cliente.';
+2026-12-16 07:45:39.375 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.telefono IS 'Teléfono de contacto del cliente. Dato personal directo. Uso: soporte y seguimiento logístico.';
+2026-12-16 07:45:39.376 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.rfc IS 'RFC del cliente. Dato personal. Uso: facturación. Cambios auditados en auditoria.cambios_clientes.';
+2026-12-16 07:45:39.377 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.edad IS 'Edad en años cumplidos. Dato personal. Uso: analítica agregada.';
+2026-12-16 07:45:39.377 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.ciudad IS 'Ciudad de residencia del cliente. Uso: logística de envíos y métricas por región.';
+2026-12-16 07:45:39.378 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.codigo_postal IS 'Código postal del cliente. Uso: validación fiscal CFDI y enrutamiento de envíos.';
+2026-12-16 07:45:39.379 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.fecha_alta IS 'Fecha de registro del cliente en el sistema. Metadato operativo generado automáticamente.';
+2026-12-16 07:45:39.380 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.segmento IS 'Clasificación comercial asignada al cliente para segmentación operativa.';
+2026-12-16 07:45:39.410 UTC [38] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.046 user=postgres database=comercial host=[local]
+2026-12-16 07:45:39.998 UTC [40] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:39.999 UTC [40] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:40.009 UTC [40] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.011 user=postgres database=comercial host=[local]
+2026-12-16 07:45:41.702 UTC [42] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:41.703 UTC [42] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:41.706 UTC [42] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.004 user=postgres database=comercial host=[local]
+2026-12-16 07:45:42.269 UTC [44] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:42.270 UTC [44] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:42.272 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE SCHEMA gobierno;
+2026-12-16 07:45:42.275 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  statement: REVOKE ALL ON SCHEMA gobierno FROM PUBLIC;
+2026-12-16 07:45:42.276 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE TABLE gobierno.solicitudes_cambio (
+	    folio            TEXT PRIMARY KEY,
+	    descripcion      TEXT NOT NULL,
+	    solicitado_por   TEXT NOT NULL,
+	    aprobado_por     TEXT,
+	    ambiente         TEXT NOT NULL CHECK (ambiente IN ('desarrollo', 'pruebas', 'produccion')),
+	    fecha_aprobacion TIMESTAMPTZ,
+	    ventana_inicio   TIMESTAMPTZ,
+	    ventana_fin      TIMESTAMPTZ
+	);
+2026-12-16 07:45:42.332 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON TABLE gobierno.solicitudes_cambio IS 'Registro de solicitudes de cambio en la base comercial. Propietario: Comité de cambios. Custodio: DBA. Evidencia de POL-06.';
+2026-12-16 07:45:42.333 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  statement: INSERT INTO gobierno.solicitudes_cambio VALUES
+	('CAM-2026-014', 'Agregar columna canal_alta a clientes', 'Gerencia Comercial',
+	 'Comité de cambios', 'produccion', now() - interval '1 day',
+	 now() - interval '5 minutes', now() + interval '1 hour');
+2026-12-16 07:45:42.335 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER TABLE clientes ADD COLUMN canal_alta VARCHAR(20);
+2026-12-16 07:45:42.336 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  statement: COMMENT ON COLUMN clientes.canal_alta IS 'Canal por el que se registró el cliente. Cambio CAM-2026-014.';
+2026-12-16 07:45:42.341 UTC [44] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.071 user=postgres database=comercial host=[local]
+2026-12-16 07:45:42.909 UTC [46] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:42.910 UTC [46] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:43.042 UTC [46] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.132 user=postgres database=comercial host=[local]
+2026-12-16 07:45:43.590 UTC [48] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:43.591 UTC [48] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:43.598 UTC [48] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.007 user=postgres database=comercial host=[local]
+2026-12-16 07:45:44.165 UTC [50] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:44.166 UTC [50] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:44.178 UTC [50] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.013 user=postgres database=comercial host=[local]
+2026-12-16 07:45:44.778 UTC [52] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:44.779 UTC [52] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:44.783 UTC [52] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.005 user=postgres database=comercial host=[local]
+2026-12-16 07:45:45.380 UTC [54] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:45.381 UTC [54] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-12-16 07:45:45.383 UTC [54] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.004 user=postgres database=comercial host=[local]
+2026-12-16 07:45:45.956 UTC [56] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-12-16 07:45:45.957 UTC [56] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
