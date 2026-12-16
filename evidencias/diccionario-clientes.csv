@@ -1,0 +1,11 @@
+columna,tipo,longitud,acepta_nulos,descripcion
+id,bigint,,NO,Identificador interno del cliente. Generado por el sistema.
+nombre,character varying,120,NO,Nombre completo. Dato personal identificador directo.
+correo,character varying,150,NO,Correo de contacto. Dato personal. Uso: notificaciones al cliente.
+telefono,character varying,20,YES,Teléfono de contacto del cliente. Dato personal directo. Uso: soporte y seguimiento logístico.
+rfc,character varying,13,YES,RFC del cliente. Dato personal. Uso: facturación. Cambios auditados en auditoria.cambios_clientes.
+edad,integer,,YES,Edad en años cumplidos. Dato personal. Uso: analítica agregada.
+ciudad,character varying,80,YES,Ciudad de residencia del cliente. Uso: logística de envíos y métricas por región.
+codigo_postal,character varying,10,YES,Código postal del cliente. Uso: validación fiscal CFDI y enrutamiento de envíos.
+fecha_alta,date,,YES,Fecha de registro del cliente en el sistema. Metadato operativo generado automáticamente.
+segmento,character varying,20,YES,Clasificación comercial asignada al cliente para segmentación operativa.
